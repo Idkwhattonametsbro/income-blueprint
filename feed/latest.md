@@ -1,33 +1,32 @@
-# Today's Post Pack · 2026-11-27
+# Today's Post Pack · 2026-11-28
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Your to-do list is too long. Cut it to 3 things and watch what happens.
+You don't need a new app. You need a shutdown ritual.
 
 ## SCRIPT (40-55s voice-over)
-Ten minutes before bed, four moves:
+The 2-2-2 rule: the cheapest way to get a calmer week.
 
-1. Phone across the room. You'll thank me at 2AM.
-2. Tomorrow's clothes out (or bag packed).
-3. Tomorrow's 3 tasks written down.
-4. Water on the nightstand.
+Two hours a week for yourself. No work, no phone. Boring is fine.
+Two hours for one person who matters to you. Coffee, walk, call.
+Two hours for future you - one small thing that makes next week easier.
 
-That's it. Future-you starts the day already winning.
+That's 6 hours out of 168. You can afford it, even broke.
 
 ## TITLE
-Why boring systems beat exciting ones
+The 1-3-5 rule for a realistic day
 
 ## CAPTION
-Boring systems survive. Exciting ones die by Thursday. This is the boring one that works. Follow for the whole system.
+Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-Free weekly reset template -> link in bio. Full 8-page kit when it's ready - follow so you don't miss it.
+The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
 One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
