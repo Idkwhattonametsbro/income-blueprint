@@ -1,35 +1,35 @@
-# Today's Post Pack · 2026-11-28
+# Today's Post Pack · 2026-11-29
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-You don't need a new app. You need a shutdown ritual.
+This Sunday ritual takes 15 minutes and saves you 5 hours.
 
 ## SCRIPT (40-55s voice-over)
-The 2-2-2 rule: the cheapest way to get a calmer week.
+The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
 
-Two hours a week for yourself. No work, no phone. Boring is fine.
-Two hours for one person who matters to you. Coffee, walk, call.
-Two hours for future you - one small thing that makes next week easier.
+Big = takes real focus, moves your life. Medium = about 30 minutes. Small = quick wins.
 
-That's 6 hours out of 168. You can afford it, even broke.
+If you finish the 1 and the 3, the day was a win. The 5 are just gravy.
+
+Your list isn't a promise - it's a menu. Pick what fits the day.
 
 ## TITLE
 The 1-3-5 rule for a realistic day
 
 ## CAPTION
-Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
+Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer week. Which 2 are you taking first?
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
+Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
-One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
+Calendar close-up, one circle drawn around Sunday, text: '15 MIN SUNDAY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
