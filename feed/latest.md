@@ -1,32 +1,32 @@
-# Today's Post Pack · 2026-11-30
+# Today's Post Pack · 2026-12-01
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Your week is a mess because you have no system - here's the 5-minute fix.
+Stop organizing your whole life. Organize the next 7 days.
 
 ## SCRIPT (40-55s voice-over)
-Every habit system assumes you have time, energy, and a clean desk.
-Broke, tired, and overwhelmed is a different game.
+15 minutes on Sunday night. That's the whole investment.
 
-Smaller than you think: 3 tasks, 10-minute evening, one page.
-Slower than you want: one habit at a time, two weeks minimum.
+Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
+Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
+Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
 
-Boring is the point. Boring systems survive. Exciting ones die by Thursday.
+That's the reset. One page. Free template in the link in bio.
 
 ## TITLE
-The one-page system that replaces productivity apps
+Why boring systems beat exciting ones
 
 ## CAPTION
-A door you close instead of a wall you fall through. That's what a shutdown ritual does. Try it tonight.
+Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer week. Which 2 are you taking first?
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-Free weekly reset template -> link in bio. Full 8-page kit when it's ready - follow so you don't miss it.
+The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
 Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
