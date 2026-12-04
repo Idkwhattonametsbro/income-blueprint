@@ -1,11 +1,11 @@
-# Today's Post Pack · 2026-12-03
+# Today's Post Pack · 2026-12-04
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Free template inside: the weekly reset that takes one page.
+Your to-do list is too long. Cut it to 3 things and watch what happens.
 
 ## SCRIPT (40-55s voice-over)
 The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
@@ -20,7 +20,7 @@ Your list isn't a promise - it's a menu. Pick what fits the day.
 The 2-2-2 rule: the cheapest way to a calmer week
 
 ## CAPTION
-Ten minutes tonight. Four moves. Tomorrow starts already winning. Save this so you remember at bedtime.
+Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer week. Which 2 are you taking first?
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
@@ -29,7 +29,7 @@ Ten minutes tonight. Four moves. Tomorrow starts already winning. Save this so y
 The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Notebook + pen flat-lay, text: 'NO APP NEEDED.'
+One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
