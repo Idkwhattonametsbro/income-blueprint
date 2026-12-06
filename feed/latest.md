@@ -1,27 +1,26 @@
-# Today's Post Pack · 2026-12-05
+# Today's Post Pack · 2026-12-06
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-The 1-3-5 rule explained in 30 seconds.
+How broke students actually get organized (no course, no app).
 
 ## SCRIPT (40-55s voice-over)
-Ten minutes before bed, four moves:
+15 minutes on Sunday night. That's the whole investment.
 
-1. Phone across the room. You'll thank me at 2AM.
-2. Tomorrow's clothes out (or bag packed).
-3. Tomorrow's 3 tasks written down.
-4. Water on the nightstand.
+Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
+Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
+Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
 
-That's it. Future-you starts the day already winning.
+That's the reset. One page. Free template in the link in bio.
 
 ## TITLE
-The 1-3-5 rule for a realistic day
+The one-page system that replaces productivity apps
 
 ## CAPTION
-A door you close instead of a wall you fall through. That's what a shutdown ritual does. Try it tonight.
+Your week doesn't need more apps. It needs one page. Save this for Sunday night - and grab the free template from the link in bio.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
@@ -30,7 +29,7 @@ A door you close instead of a wall you fall through. That's what a shutdown ritu
 Free weekly reset template -> link in bio. Full 8-page kit when it's ready - follow so you don't miss it.
 
 ## THUMBNAIL IDEA
-Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
+Calendar close-up, one circle drawn around Sunday, text: '15 MIN SUNDAY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
