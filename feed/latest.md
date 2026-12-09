@@ -1,24 +1,23 @@
-# Today's Post Pack · 2026-12-08
+# Today's Post Pack · 2026-12-09
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-How broke students actually get organized (no course, no app).
+I stopped buying planners. This free one-page reset does more.
 
 ## SCRIPT (40-55s voice-over)
-Ten minutes before bed, four moves:
+15 minutes on Sunday night. That's the whole investment.
 
-1. Phone across the room. You'll thank me at 2AM.
-2. Tomorrow's clothes out (or bag packed).
-3. Tomorrow's 3 tasks written down.
-4. Water on the nightstand.
+Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
+Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
+Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
 
-That's it. Future-you starts the day already winning.
+That's the reset. One page. Free template in the link in bio.
 
 ## TITLE
-The 15-minute Sunday ritual that fixes your week
+How broke students get organized (no course, no app)
 
 ## CAPTION
 Boring systems survive. Exciting ones die by Thursday. This is the boring one that works. Follow for the whole system.
@@ -30,7 +29,7 @@ Boring systems survive. Exciting ones die by Thursday. This is the boring one th
 Free weekly reset template -> link in bio. Full 8-page kit when it's ready - follow so you don't miss it.
 
 ## THUMBNAIL IDEA
-Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
+Notebook + pen flat-lay, text: 'NO APP NEEDED.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
