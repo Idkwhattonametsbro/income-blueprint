@@ -1,23 +1,23 @@
-# Today's Etsy Product Pack · 2026-12-09
+# Today's Etsy Product Pack · 2026-12-10
 
 **Store niche:** minimal, calm, productive printables · **Freebie lead:** The One-Page Weekly Reset
 
 ---
 
 ## PRODUCT
-Habit Tracker + Yearly Overview
+Meal Planner + Grocery List Printable
 
 ## WHY IT SELLS
-Habit trackers combine planner + self-improvement demand - two files, one listing.
+Meal planning printables have steady demand and gift appeal - easy to screenshot for the listing.
 
 ## LISTING TITLE (140 chars max)
-Habit Tracker + Yearly Overview | Minimal Printable | A4 Digital Download PDF
+Meal Planner + Grocery List Printable | Minimal Printable | A4 Digital Download PDF
 
 ## 13 TAGS
 digital download, printable, planner, template, pdf, minimal, organizer, budget, habits, a4, printable planner, instant download, gift for students
 
 ## DESCRIPTION (premium, no hype)
-Habit Tracker + Yearly Overview
+Meal Planner + Grocery List Printable
 
 WHAT'S INSIDE
 • One clean page, ready to print
@@ -25,7 +25,7 @@ WHAT'S INSIDE
 • Print as many copies as you need
 
 WHY IT WORKS
-Habit trackers combine planner + self-improvement demand - two files, one listing.
+Meal planning printables have steady demand and gift appeal - easy to screenshot for the listing.
 
 DETAILS
 • Instant digital download - nothing ships
@@ -36,13 +36,13 @@ DETAILS
 NOTE: This is a digital download. No physical item will be shipped.
 
 ## PRICE
-$5 USD
+$4 USD
 
 ## IMAGE BRIEF (for your listing mockup)
-Flat-lay mockup of the printed page on a cream background, warm orange accent, big readable title 'Habit Tracker + Yearly Overview'.
+Flat-lay mockup of the printed page on a cream background, warm orange accent, big readable title 'Meal Planner + Grocery List Printable'.
 
 ## PRODUCT FILE
-See `product_2026-12-09.html` next to this file - open it, screenshot or print-to-PDF, and use it as the listing's product image and download.
+See `product_2026-12-10.html` next to this file - open it, screenshot or print-to-PDF, and use it as the listing's product image and download.
 
 ---
 **Next step:** create the listing on Etsy/Gumroad using the title, tags and description above.
