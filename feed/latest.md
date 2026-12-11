@@ -1,36 +1,35 @@
-# Today's Post Pack · 2026-12-10
+# Today's Post Pack · 2026-12-11
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-The 2-2-2 rule: the cheapest way to get a calmer week.
+Do this every Sunday night and Monday stops feeling like a war.
 
 ## SCRIPT (40-55s voice-over)
-When does your day actually end? If the answer is 'never', fix it tonight.
+The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
 
-Pick a time. At that time, three things:
-1. Write tomorrow's 3 tasks. Your brain can stop holding them.
-2. Close every tab - phone and brain.
-3. One sentence: 'Done for today.' Say it out loud.
+Big = takes real focus, moves your life. Medium = about 30 minutes. Small = quick wins.
 
-Ten minutes. The end of the day becomes a door you close instead of a wall you fall through.
+If you finish the 1 and the 3, the day was a win. The 5 are just gravy.
+
+Your list isn't a promise - it's a menu. Pick what fits the day.
 
 ## TITLE
-Why boring systems beat exciting ones
+The 15-minute Sunday ritual that fixes your week
 
 ## CAPTION
-No course. No app. Twenty cents a week. The one-page system that actually works when you're broke and tired. Free template in the link in bio.
+Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-Free weekly reset template -> link in bio. Full 8-page kit when it's ready - follow so you don't miss it.
+The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Calendar close-up, one circle drawn around Sunday, text: '15 MIN SUNDAY.'
+Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
