@@ -1,23 +1,23 @@
-# Today's Post Pack · 2026-12-12
+# Today's Post Pack · 2026-12-13
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Your week is a mess because you have no system - here's the 5-minute fix.
+How broke students actually get organized (no course, no app).
 
 ## SCRIPT (40-55s voice-over)
-15 minutes on Sunday night. That's the whole investment.
+Every habit system assumes you have time, energy, and a clean desk.
+Broke, tired, and overwhelmed is a different game.
 
-Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
-Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
-Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
+Smaller than you think: 3 tasks, 10-minute evening, one page.
+Slower than you want: one habit at a time, two weeks minimum.
 
-That's the reset. One page. Free template in the link in bio.
+Boring is the point. Boring systems survive. Exciting ones die by Thursday.
 
 ## TITLE
-The one-page system that replaces productivity apps
+The 10-minute evening that makes tomorrow effortless
 
 ## CAPTION
 Boring systems survive. Exciting ones die by Thursday. This is the boring one that works. Follow for the whole system.
@@ -26,10 +26,10 @@ Boring systems survive. Exciting ones die by Thursday. This is the boring one th
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-Free weekly reset template -> link in bio. Full 8-page kit when it's ready - follow so you don't miss it.
+The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Calendar close-up, one circle drawn around Sunday, text: '15 MIN SUNDAY.'
+Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
