@@ -1,26 +1,26 @@
-# Today's Post Pack · 2026-12-13
+# Today's Post Pack · 2026-12-14
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-How broke students actually get organized (no course, no app).
+Free template inside: the weekly reset that takes one page.
 
 ## SCRIPT (40-55s voice-over)
-Every habit system assumes you have time, energy, and a clean desk.
-Broke, tired, and overwhelmed is a different game.
+15 minutes on Sunday night. That's the whole investment.
 
-Smaller than you think: 3 tasks, 10-minute evening, one page.
-Slower than you want: one habit at a time, two weeks minimum.
+Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
+Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
+Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
 
-Boring is the point. Boring systems survive. Exciting ones die by Thursday.
+That's the reset. One page. Free template in the link in bio.
 
 ## TITLE
-The 10-minute evening that makes tomorrow effortless
+The shutdown ritual that ends your day properly
 
 ## CAPTION
-Boring systems survive. Exciting ones die by Thursday. This is the boring one that works. Follow for the whole system.
+Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer week. Which 2 are you taking first?
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
