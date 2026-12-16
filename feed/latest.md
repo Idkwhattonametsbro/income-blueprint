@@ -5,19 +5,19 @@
 ---
 
 ## HOOK (first second, no intro)
-Do this every Sunday night and Monday stops feeling like a war.
+If you can't keep a habit for a week, you're not the problem. The system is.
 
 ## SCRIPT (40-55s voice-over)
-The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
+Every Sunday night, same three moves:
 
-Big = takes real focus, moves your life. Medium = about 30 minutes. Small = quick wins.
+1. Clean slate - wipe last week's list. Guilt doesn't live in this system.
+2. Plan meals and money - one line each. Broke-friendly means predictable.
+3. Put one fun thing in the calendar first. Not last. First.
 
-If you finish the 1 and the 3, the day was a win. The 5 are just gravy.
-
-Your list isn't a promise - it's a menu. Pick what fits the day.
+Monday then feels like a start, not a surprise. Free template in the link in bio.
 
 ## TITLE
-The shutdown ritual that ends your day properly
+The 1-3-5 rule for a realistic day
 
 ## CAPTION
 Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
@@ -26,10 +26,10 @@ Apps add features. This system subtracts. One page is easier to keep than any ap
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-Save this for Sunday night. Free template in the link in bio.
+Free weekly reset template -> link in bio. Full 8-page kit when it's ready - follow so you don't miss it.
 
 ## THUMBNAIL IDEA
-Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
+Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
