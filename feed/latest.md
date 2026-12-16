@@ -1,32 +1,32 @@
-# Today's Post Pack · 2026-12-14
+# Today's Post Pack · 2026-12-16
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Free template inside: the weekly reset that takes one page.
+Do this every Sunday night and Monday stops feeling like a war.
 
 ## SCRIPT (40-55s voice-over)
-15 minutes on Sunday night. That's the whole investment.
+The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
 
-Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
-Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
-Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
+Big = takes real focus, moves your life. Medium = about 30 minutes. Small = quick wins.
 
-That's the reset. One page. Free template in the link in bio.
+If you finish the 1 and the 3, the day was a win. The 5 are just gravy.
+
+Your list isn't a promise - it's a menu. Pick what fits the day.
 
 ## TITLE
 The shutdown ritual that ends your day properly
 
 ## CAPTION
-Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer week. Which 2 are you taking first?
+Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
+Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
 Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
