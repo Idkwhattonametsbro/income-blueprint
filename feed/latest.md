@@ -1,4 +1,4 @@
-# Today's Post Pack · 2026-12-18
+# Today's Post Pack · 2026-12-19
 
 **Niche:** calm weekly systems for broke students and first-job people
 
@@ -8,20 +8,20 @@
 This Sunday ritual takes 15 minutes and saves you 5 hours.
 
 ## SCRIPT (40-55s voice-over)
-Ten minutes before bed, four moves:
+When does your day actually end? If the answer is 'never', fix it tonight.
 
-1. Phone across the room. You'll thank me at 2AM.
-2. Tomorrow's clothes out (or bag packed).
-3. Tomorrow's 3 tasks written down.
-4. Water on the nightstand.
+Pick a time. At that time, three things:
+1. Write tomorrow's 3 tasks. Your brain can stop holding them.
+2. Close every tab - phone and brain.
+3. One sentence: 'Done for today.' Say it out loud.
 
-That's it. Future-you starts the day already winning.
+Ten minutes. The end of the day becomes a door you close instead of a wall you fall through.
 
 ## TITLE
-The 2-2-2 rule: the cheapest way to a calmer week
+Why boring systems beat exciting ones
 
 ## CAPTION
-A door you close instead of a wall you fall through. That's what a shutdown ritual does. Try it tonight.
+No course. No app. Twenty cents a week. The one-page system that actually works when you're broke and tired. Free template in the link in bio.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
@@ -30,7 +30,7 @@ A door you close instead of a wall you fall through. That's what a shutdown ritu
 The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
+One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
