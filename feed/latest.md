@@ -1,11 +1,11 @@
-# Today's Post Pack · 2026-12-19
+# Today's Post Pack · 2026-12-20
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-This Sunday ritual takes 15 minutes and saves you 5 hours.
+Your to-do list is too long. Cut it to 3 things and watch what happens.
 
 ## SCRIPT (40-55s voice-over)
 When does your day actually end? If the answer is 'never', fix it tonight.
@@ -21,16 +21,16 @@ Ten minutes. The end of the day becomes a door you close instead of a wall you f
 Why boring systems beat exciting ones
 
 ## CAPTION
-No course. No app. Twenty cents a week. The one-page system that actually works when you're broke and tired. Free template in the link in bio.
+Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
+Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
-One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
+Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
