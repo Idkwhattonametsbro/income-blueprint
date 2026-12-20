@@ -1,4 +1,4 @@
-# Today's Etsy Product Pack · 2026-12-19
+# Today's Etsy Product Pack · 2026-12-20
 
 **Store niche:** minimal, calm, productive printables · **Freebie lead:** The One-Page Weekly Reset
 
@@ -42,7 +42,7 @@ $8 USD
 Flat-lay mockup of the printed page on a cream background, warm orange accent, big readable title 'Wedding Planning Checklist Pack'.
 
 ## PRODUCT FILE
-See `product_2026-12-19.html` next to this file - open it, screenshot or print-to-PDF, and use it as the listing's product image and download.
+See `product_2026-12-20.html` next to this file - open it, screenshot or print-to-PDF, and use it as the listing's product image and download.
 
 ---
 **Next step:** create the listing on Etsy/Gumroad using the title, tags and description above.
