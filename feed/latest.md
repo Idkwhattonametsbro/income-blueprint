@@ -1,11 +1,11 @@
-# Today's Post Pack · 2026-12-21
+# Today's Post Pack · 2026-12-22
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Everything in my weekly system fits on one page - here it is.
+3 apps you already have that can replace $200 of productivity tools.
 
 ## SCRIPT (40-55s voice-over)
 When does your day actually end? If the answer is 'never', fix it tonight.
@@ -18,10 +18,10 @@ Pick a time. At that time, three things:
 Ten minutes. The end of the day becomes a door you close instead of a wall you fall through.
 
 ## TITLE
-Why boring systems beat exciting ones
+The 10-minute evening that makes tomorrow effortless
 
 ## CAPTION
-Your week doesn't need more apps. It needs one page. Save this for Sunday night - and grab the free template from the link in bio.
+Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
@@ -30,7 +30,7 @@ Your week doesn't need more apps. It needs one page. Save this for Sunday night 
 The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
+Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
