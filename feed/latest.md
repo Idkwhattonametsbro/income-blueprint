@@ -1,24 +1,24 @@
-# Today's Post Pack · 2026-12-22
+# Today's Post Pack · 2026-12-23
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-3 apps you already have that can replace $200 of productivity tools.
+You don't need a new app. You need a shutdown ritual.
 
 ## SCRIPT (40-55s voice-over)
-When does your day actually end? If the answer is 'never', fix it tonight.
+You don't need Notion. You don't need a 47-step productivity guru system.
 
-Pick a time. At that time, three things:
-1. Write tomorrow's 3 tasks. Your brain can stop holding them.
-2. Close every tab - phone and brain.
-3. One sentence: 'Done for today.' Say it out loud.
+One notebook, one pen, one page a day:
+- Top: today's 3.
+- Middle: the deadline that scares you.
+- Bottom: one line you're grateful for.
 
-Ten minutes. The end of the day becomes a door you close instead of a wall you fall through.
+Cost: about 20 cents a week. The students who pass aren't more disciplined - they have a system small enough to keep.
 
 ## TITLE
-The 10-minute evening that makes tomorrow effortless
+The 15-minute Sunday ritual that fixes your week
 
 ## CAPTION
 Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
@@ -27,7 +27,7 @@ Apps add features. This system subtracts. One page is easier to keep than any ap
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
+Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
 Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
