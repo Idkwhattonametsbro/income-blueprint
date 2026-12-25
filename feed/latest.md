@@ -1,32 +1,33 @@
-# Today's Post Pack · 2026-12-24
+# Today's Post Pack · 2026-12-25
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Do this every Sunday night and Monday stops feeling like a war.
+Your phone is the problem. Here's the 3-tab setup that fixes it.
 
 ## SCRIPT (40-55s voice-over)
-Every Sunday night, same three moves:
+You don't need Notion. You don't need a 47-step productivity guru system.
 
-1. Clean slate - wipe last week's list. Guilt doesn't live in this system.
-2. Plan meals and money - one line each. Broke-friendly means predictable.
-3. Put one fun thing in the calendar first. Not last. First.
+One notebook, one pen, one page a day:
+- Top: today's 3.
+- Middle: the deadline that scares you.
+- Bottom: one line you're grateful for.
 
-Monday then feels like a start, not a surprise. Free template in the link in bio.
+Cost: about 20 cents a week. The students who pass aren't more disciplined - they have a system small enough to keep.
 
 ## TITLE
-How broke students get organized (no course, no app)
+The one-page system that replaces productivity apps
 
 ## CAPTION
-The 1-3-5 rule: one big, three medium, five small. Finish the 1 and the 3 and the day is a win. Save this for tomorrow morning.
+Ten minutes tonight. Four moves. Tomorrow starts already winning. Save this so you remember at bedtime.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
+Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
 Notebook + pen flat-lay, text: 'NO APP NEEDED.'
