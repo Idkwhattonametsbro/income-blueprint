@@ -1,27 +1,26 @@
-# Today's Post Pack · 2026-12-25
+# Today's Post Pack · 2026-12-26
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-Your phone is the problem. Here's the 3-tab setup that fixes it.
+The 2-2-2 rule: the cheapest way to get a calmer week.
 
 ## SCRIPT (40-55s voice-over)
-You don't need Notion. You don't need a 47-step productivity guru system.
+15 minutes on Sunday night. That's the whole investment.
 
-One notebook, one pen, one page a day:
-- Top: today's 3.
-- Middle: the deadline that scares you.
-- Bottom: one line you're grateful for.
+Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
+Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
+Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
 
-Cost: about 20 cents a week. The students who pass aren't more disciplined - they have a system small enough to keep.
+That's the reset. One page. Free template in the link in bio.
 
 ## TITLE
-The one-page system that replaces productivity apps
+The 10-minute evening that makes tomorrow effortless
 
 ## CAPTION
-Ten minutes tonight. Four moves. Tomorrow starts already winning. Save this so you remember at bedtime.
+The 1-3-5 rule: one big, three medium, five small. Finish the 1 and the 3 and the day is a win. Save this for tomorrow morning.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
@@ -30,7 +29,7 @@ Ten minutes tonight. Four moves. Tomorrow starts already winning. Save this so y
 Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
-Notebook + pen flat-lay, text: 'NO APP NEEDED.'
+One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
