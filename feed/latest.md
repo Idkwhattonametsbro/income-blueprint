@@ -1,26 +1,27 @@
-# Today's Post Pack · 2026-12-26
+# Today's Post Pack · 2026-12-27
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-The 2-2-2 rule: the cheapest way to get a calmer week.
+How broke students actually get organized (no course, no app).
 
 ## SCRIPT (40-55s voice-over)
-15 minutes on Sunday night. That's the whole investment.
+Ten minutes before bed, four moves:
 
-Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
-Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
-Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
+1. Phone across the room. You'll thank me at 2AM.
+2. Tomorrow's clothes out (or bag packed).
+3. Tomorrow's 3 tasks written down.
+4. Water on the nightstand.
 
-That's the reset. One page. Free template in the link in bio.
+That's it. Future-you starts the day already winning.
 
 ## TITLE
-The 10-minute evening that makes tomorrow effortless
+The 2-2-2 rule: the cheapest way to a calmer week
 
 ## CAPTION
-The 1-3-5 rule: one big, three medium, five small. Finish the 1 and the 3 and the day is a win. Save this for tomorrow morning.
+No course. No app. Twenty cents a week. The one-page system that actually works when you're broke and tired. Free template in the link in bio.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
@@ -29,7 +30,7 @@ The 1-3-5 rule: one big, three medium, five small. Finish the 1 and the 3 and th
 Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
-One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
+Calendar close-up, one circle drawn around Sunday, text: '15 MIN SUNDAY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
