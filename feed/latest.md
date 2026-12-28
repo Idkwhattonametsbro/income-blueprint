@@ -1,36 +1,35 @@
-# Today's Post Pack · 2026-12-27
+# Today's Post Pack · 2026-12-28
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-How broke students actually get organized (no course, no app).
+You don't need a new app. You need a shutdown ritual.
 
 ## SCRIPT (40-55s voice-over)
-Ten minutes before bed, four moves:
+The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
 
-1. Phone across the room. You'll thank me at 2AM.
-2. Tomorrow's clothes out (or bag packed).
-3. Tomorrow's 3 tasks written down.
-4. Water on the nightstand.
+Big = takes real focus, moves your life. Medium = about 30 minutes. Small = quick wins.
 
-That's it. Future-you starts the day already winning.
+If you finish the 1 and the 3, the day was a win. The 5 are just gravy.
+
+Your list isn't a promise - it's a menu. Pick what fits the day.
 
 ## TITLE
-The 2-2-2 rule: the cheapest way to a calmer week
+The shutdown ritual that ends your day properly
 
 ## CAPTION
-No course. No app. Twenty cents a week. The one-page system that actually works when you're broke and tired. Free template in the link in bio.
+Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-Save this for Sunday night. Free template in the link in bio.
+The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Calendar close-up, one circle drawn around Sunday, text: '15 MIN SUNDAY.'
+Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
