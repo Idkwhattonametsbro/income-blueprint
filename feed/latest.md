@@ -1,11 +1,11 @@
-# Today's Post Pack · 2026-12-28
+# Today's Post Pack · 2026-12-29
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-You don't need a new app. You need a shutdown ritual.
+3 apps you already have that can replace $200 of productivity tools.
 
 ## SCRIPT (40-55s voice-over)
 The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
@@ -20,7 +20,7 @@ Your list isn't a promise - it's a menu. Pick what fits the day.
 The shutdown ritual that ends your day properly
 
 ## CAPTION
-Apps add features. This system subtracts. One page is easier to keep than any app. Link in bio for the free template.
+No course. No app. Twenty cents a week. The one-page system that actually works when you're broke and tired. Free template in the link in bio.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
