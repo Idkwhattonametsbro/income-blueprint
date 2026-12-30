@@ -1,23 +1,24 @@
-# Today's Post Pack · 2026-12-29
+# Today's Post Pack · 2026-12-30
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-3 apps you already have that can replace $200 of productivity tools.
+If you can't keep a habit for a week, you're not the problem. The system is.
 
 ## SCRIPT (40-55s voice-over)
-The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
+You don't need Notion. You don't need a 47-step productivity guru system.
 
-Big = takes real focus, moves your life. Medium = about 30 minutes. Small = quick wins.
+One notebook, one pen, one page a day:
+- Top: today's 3.
+- Middle: the deadline that scares you.
+- Bottom: one line you're grateful for.
 
-If you finish the 1 and the 3, the day was a win. The 5 are just gravy.
-
-Your list isn't a promise - it's a menu. Pick what fits the day.
+Cost: about 20 cents a week. The students who pass aren't more disciplined - they have a system small enough to keep.
 
 ## TITLE
-The shutdown ritual that ends your day properly
+The 10-minute evening that makes tomorrow effortless
 
 ## CAPTION
 No course. No app. Twenty cents a week. The one-page system that actually works when you're broke and tired. Free template in the link in bio.
@@ -29,7 +30,7 @@ No course. No app. Twenty cents a week. The one-page system that actually works 
 The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
+Calendar close-up, one circle drawn around Sunday, text: '15 MIN SUNDAY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
