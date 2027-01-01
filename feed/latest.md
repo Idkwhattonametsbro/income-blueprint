@@ -1,23 +1,23 @@
-# Today's Post Pack · 2026-12-31
+# Today's Post Pack · 2027-01-01
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-The 1-3-5 rule explained in 30 seconds.
+This Sunday ritual takes 15 minutes and saves you 5 hours.
 
 ## SCRIPT (40-55s voice-over)
-The 1-3-5 rule: one big thing, three medium things, five small things. That's a realistic day.
+15 minutes on Sunday night. That's the whole investment.
 
-Big = takes real focus, moves your life. Medium = about 30 minutes. Small = quick wins.
+Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
+Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
+Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
 
-If you finish the 1 and the 3, the day was a win. The 5 are just gravy.
-
-Your list isn't a promise - it's a menu. Pick what fits the day.
+That's the reset. One page. Free template in the link in bio.
 
 ## TITLE
-The 10-minute evening that makes tomorrow effortless
+The 1-3-5 rule for a realistic day
 
 ## CAPTION
 Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer week. Which 2 are you taking first?
@@ -29,7 +29,7 @@ Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer
 Save this for Sunday night. Free template in the link in bio.
 
 ## THUMBNAIL IDEA
-One-page planner mockup, big text: 'ONE PAGE. CALM WEEK.' orange accent.
+Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
