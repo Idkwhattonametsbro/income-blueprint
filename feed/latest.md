@@ -1,35 +1,36 @@
-# Today's Post Pack · 2027-01-01
+# Today's Post Pack · 2027-01-02
 
 **Niche:** calm weekly systems for broke students and first-job people
 
 ---
 
 ## HOOK (first second, no intro)
-This Sunday ritual takes 15 minutes and saves you 5 hours.
+Everything in my weekly system fits on one page - here it is.
 
 ## SCRIPT (40-55s voice-over)
-15 minutes on Sunday night. That's the whole investment.
+When does your day actually end? If the answer is 'never', fix it tonight.
 
-Step 1: brain dump - write everything floating in your head on one page. The mess lives in your head, not your calendar.
-Step 2: pick 3 - circle the three things that actually matter this week. Everything else is a bonus.
-Step 3: one anchor - one meal, one walk, one early night. One thing that keeps the week human.
+Pick a time. At that time, three things:
+1. Write tomorrow's 3 tasks. Your brain can stop holding them.
+2. Close every tab - phone and brain.
+3. One sentence: 'Done for today.' Say it out loud.
 
-That's the reset. One page. Free template in the link in bio.
+Ten minutes. The end of the day becomes a door you close instead of a wall you fall through.
 
 ## TITLE
 The 1-3-5 rule for a realistic day
 
 ## CAPTION
-Six hours out of 168. That's all the 2-2-2 rule costs - and it buys you a calmer week. Which 2 are you taking first?
+Your week doesn't need more apps. It needs one page. Save this for Sunday night - and grab the free template from the link in bio.
 
 ## HASHTAGS (3 max)
 #calmproductivity #weeklyreset #calm
 
 ## PIN COMMENT
-Save this for Sunday night. Free template in the link in bio.
+The free one-page reset is in the link in bio. Want the whole 8-page Calm Week System? It's live now.
 
 ## THUMBNAIL IDEA
-Two-column visual: messy brain vs one page, text: 'BRAIN DUMP FIRST.'
+Phone screenshot of a clean 3-task list, big text: '3 THINGS ONLY.'
 
 ---
 **Post at:** evening, around 19:00-20:00 local · **Platform:** YouTube Shorts then mirror to TikTok
